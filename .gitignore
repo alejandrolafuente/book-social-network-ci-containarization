@@ -1,0 +1,9 @@
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+.uploads
+
+# Configurações locais
+book-network/src/main/resources/application-dev-local.yml
