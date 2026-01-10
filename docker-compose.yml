@@ -28,6 +28,8 @@ services:
       - 8088:8088
     networks:
       - spring-demo
+    environment:
+    - EMAIL_PASSWORD=${EMAIL_PASSWORD}
     depends_on:
       - postgres
 

@@ -46,9 +46,10 @@ EXPOSE 8088
 # 11. variaveis de ambiente pro bd e pra app em .resources/application-dev.yml
 # usar os nomes definidos no docker-compose!
 ENV DB_URL=jdbc:postgresql://postgres-sql-bsn:5432/book_social_network
-#ENV MAILDEV_URL=localhost
-
 ENV ACTIVE_PROFILE=${PROFILE}
 ENV JAR_VERSION=${APP_VERSION}
+ENV EMAIL_HOSTNAME=missing_host_name
+ENV EMAIL_USER_NAME=missing_user_name
+ENV EMAIL_PASSWORD=missing_password
 
 CMD java -jar -Dspring.profiles.active=${ACTIVE_PROFILE} -Dspring.datasource.url=${DB_URL}  book-network-${JAR_VERSION}.jar

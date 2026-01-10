@@ -7,3 +7,5 @@
 
 # Configurações locais
 book-network/src/main/resources/application-dev-local.yml
+
+.env
